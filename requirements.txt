@@ -1,4 +1,0 @@
-Flask
-instagrapi
-python-dotenv
-Werkzeug
